@@ -12,13 +12,16 @@
   },
   "dependencies": {
     "@repo/ui": "*",
+    "axios": "^1.13.2",
     "next": "16.1.0",
+    "next-auth": "^4.24.13",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@repo/eslint-config": "*",
     "@repo/typescript-config": "*",
+    "@types/next": "^8.0.7",
     "@types/node": "^22.15.3",
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",
