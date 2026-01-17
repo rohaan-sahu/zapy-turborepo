@@ -1,0 +1,29 @@
+{
+    "name": "@zapy/auth",
+    "type": "module",
+    "scripts": {
+	"dev": "tsc --watch",
+	"build": "tsc"
+    },
+    "exports": {
+	"./user": {
+		"email": "./src/email.ts"
+	},
+	"./add": {
+		"types": "./src/add.ts",
+		"default": "./dist/add.js"
+	},
+	"./admin": {
+		"email": ".src/solana.js"
+	}
+    },
+
+    "imports": {
+	"#middleware":"./src/helpers/middleWare.js"
+    },
+
+    "devDependencies": {
+	    "typescript": "latest",
+	    "@repo/typescript-config" : "*"
+    }
+}

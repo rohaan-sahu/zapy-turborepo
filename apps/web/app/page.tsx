@@ -66,6 +66,13 @@ export default function Home() {
         <Button appName="web" className={styles.secondary}>
           Open alert
         </Button>
+        <Image
+              className={styles.logo}
+              src="/zapy-demo.gif"
+              alt="Vercel logomark"
+              width={400}
+              height={170}
+          />
       </main>
       <footer className={styles.footer}>
         <a
